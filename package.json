@@ -1,0 +1,12 @@
+{
+  "name": "tareas-express",
+  "version": "1.0.0",
+  "description": "CRUD básico de tareas con Node.js y Express",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
